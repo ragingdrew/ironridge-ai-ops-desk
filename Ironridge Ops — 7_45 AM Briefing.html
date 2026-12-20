@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ironridge Ops — 7:45 AM Briefing</title>
+<meta name="claude:search" content="Morning operations briefing for Ironridge Wire & Structural. Shows five quotes and jobs as ready, waiting or stopped, the money protected by quote checks, orders on hold, next steps and owner decisions, plus four lessons learned. Warm slate and orange, with drawn wire coils and a steel beam. Also called an ops dashboard, owner briefing or daily queue board.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f1ee,#1c1917);--card:light-dark(#fff,#2a2623);--ink:light-dark(#26211e,#f4f0ec);--soft:light-dark(#5d554f,#bdb4ac);--line:light-dark(#d9d3cd,#463f3a);
+--slate:#37312d;--slate2:#4a433e;--orange:light-dark(#f27a30,#e06c24);--coal:#231e1b;
+--go:light-dark(#1e7243,#2a8552);--wait:light-dark(#f3bc3c,#e5ad2e);--stop:light-dark(#b0241c,#bd342b);--call:light-dark(#fdeade,#43301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Semi Condensed",Barlow,"Arial Narrow",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.band{padding:clamp(28px,4vw,52px) max(16px,calc((100vw - 1160px)/2),4vw)}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--slate);color:#f7f3ef;padding-bottom:0}
+.top h1{font-size:clamp(32px,5.4vw,52px)}
+.top .when{color:#d3c9c0;margin-top:8px}
+.top .lead{font-size:clamp(18px,2.4vw,22px);font-weight:500;margin-top:18px;max-width:34em}
+.rack{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,2vw,24px);margin-top:28px}
+.rack a{color:inherit;text-decoration:none;text-align:center;display:flex;flex-direction:column;align-items:center}
+.rack svg{width:100%;max-width:150px;display:block}
+.rack a:hover svg{transform:translateY(-3px)}.rack svg{transition:transform .15s}
+.shelf{height:12px;background:var(--orange);margin:0 calc(50% - 50vw)}
+.tags{background:var(--slate2);margin:0 calc(50% - 50vw);padding:14px calc(50vw - 50%) 18px}
+.tags .rack{margin:0;align-items:start}
+.tag{display:inline-flex;align-items:center;justify-content:center;gap:5px;border-radius:4px;padding:3px 9px;font-weight:700;font-size:15px;line-height:1.3}
+.tag svg{width:14px;height:14px;flex:none}
+.go{background:var(--go);color:#fff}.wait{background:var(--wait);color:var(--coal)}.stop{background:var(--stop);color:#fff}
+.tags b{font-size:14px;margin-top:6px;font-weight:600}.tags small{font-size:13px;color:#d9cfc6;line-height:1.25}
+@media(max-width:560px){.tag{padding:3px 6px;font-size:14px}.tags small{display:none}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="coil" viewBox="0 0 100 92">
+<circle cx="50" cy="48" r="44" fill="#a39a91"/><path d="M50 4a44 44 0 0 1 0 88 38 44 0 0 0 0-88" fill="#7d746c"/>
+<g fill="none" stroke="#5f5750" stroke-width="1.3"><circle cx="50" cy="48" r="40"/><circle cx="50" cy="48" r="36"/><circle cx="50" cy="48" r="32"/><circle cx="50" cy="48" r="28"/><circle cx="50" cy="48" r="24"/></g>
+<path d="M16 26a41 41 0 0 1 24-18" fill="none" stroke="#ddd5cd" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="50" cy="48" r="20" fill="#37312d"/><path d="M33 38a20 20 0 0 1 34 0 24 24 0 0 0-34 0" fill="#1f1a17"/>
+<g stroke="#f27a30" stroke-width="5"><path d="M50 3v26M11 70l22-12M89 70L67 58"/></g></symbol>
+<symbol id="beam" viewBox="0 0 100 92">
+<path d="M8 30L34 8h58L66 30z" fill="#cfc6bd"/><path d="M66 30L92 8v9L66 39z" fill="#7d746c"/>
+<path d="M44 39h22l18-15v46L66 83H44z" fill="#6a625b"/><path d="M66 83L92 61v9L66 92z" fill="#7d746c"/><path d="M44 74l10-9h30l-18 9z" fill="#b9b0a7"/>
+<path d="M8 30h58v9H43v35h23v18H8V74h23V39H8z" fill="#a39a91"/><path d="M8 83h58v9H8z" fill="#8d847c"/>
+<path d="M8 30h58" stroke="#f27a30" stroke-width="3"/></symbol>
+<symbol id="ok" viewBox="0 0 16 16"><path d="M2.5 8.5l3.5 4 7.500-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="pause" viewBox="0 0 16 16"><path d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="x" viewBox="0 0 16 16"><path d="M3.500 3.500l9 9M12.500 3.500l-9 9" stroke="currentColor" stroke-width="2.800" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<header class="band top">
+<h1>Ironridge Ops — 7:45 AM Briefing</h1>
+<p class="when">Monday, December 21, 2026, Central Time. Prepared for Derek Vance and Goldbar Staffing.</p>
+<p class="lead">1 quote is ready to send. 4 items are on hold, and 3 of them need a decision from Derek.</p>
+<div class="rack" aria-hidden="true">
+<a href="#t-01" tabindex="-1"><svg viewBox="0 0 100 92"><use href="#coil"/></svg></a>
+<a href="#t-03" tabindex="-1"><svg viewBox="0 0 100 92"><use href="#coil"/></svg></a>
+<a href="#t-05" tabindex="-1"><svg viewBox="0 0 100 92"><use href="#coil"/></svg></a>
+<a href="#t-02" tabindex="-1"><svg viewBox="0 0 100 92"><use href="#coil"/></svg></a>
+<a href="#t-04" tabindex="-1"><svg viewBox="0 0 100 92"><use href="#beam"/></svg></a>
+</div>
+<div class="shelf"></div>
+<nav class="tags" aria-label="Today's queue"><div class="rack">
+<a href="#t-01"><span class="tag go"><svg><use href="#ok"/></svg>Send</span><b>T-01</b><small>LoneStar Ag Fencing</small></a>
+<a href="#t-03"><span class="tag wait"><svg><use href="#pause"/></svg>Wait</span><b>T-03</b><small>Red River Precast</small></a>
+<a href="#t-05"><span class="tag wait"><svg><use href="#pause"/></svg>Wait</span><b>T-05</b><small>Mesquite Utility Works</small></a>
+<a href="#t-02"><span class="tag stop"><svg><use href="#x"/></svg>Stop</span><b>T-02</b><small>12-ton wire quote</small></a>
+<a href="#t-04"><span class="tag stop"><svg><use href="#x"/></svg>Stop</span><b>T-04</b><small>Brazos Industrial Builders</small></a>
+</div></nav>
+</header>
+
+<style>
+.money{background:var(--orange);color:var(--coal);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.money h2{font-size:22px}.money .big{font-size:clamp(50px,8.500vw,84px);line-height:1;margin-top:8px;display:block}
+.bar{display:flex;gap:2px;height:30px;margin-top:20px}.bar i{display:block}.bar i:first-child{background:var(--coal);width:68.7%;border-radius:4px 0 0 4px}.bar i:last-child{background:#7b3208;flex:1;border-radius:0 4px 4px 0}
+.split{display:flex;gap:2px;margin-top:8px;font-size:15px;line-height:1.35}.split p:first-child{width:68.7%;padding-right:10px}.split p:last-child{flex:1}.split .num{display:block;font-size:20px}
+.risk{border-top:2px solid var(--coal);padding:14px 0 16px}.risk:first-of-type{margin-top:12px}.risk div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 16px;font-weight:700;font-size:18px}.risk .num{font-size:30px}.risk p{margin-top:4px;font-weight:500}
+@media(max-width:700px){.money{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band money">
+<div>
+<h2>Quote losses stopped before they went out</h2>
+<span class="num big">$7,535.20</span>
+<div class="bar" aria-hidden="true"><i></i><i></i></div>
+<div class="split"><p><span class="num">$5,176.80</span>T-02, underpriced quote with free coating</p><p><span class="num">$2,358.40</span>T-05, unapproved discount</p></div>
+</div>
+<div>
+<h2>Orders on hold, separate from the savings</h2>
+<div class="risk"><div><span>Red River Precast, T-03</span><span class="num">$23,571.00</span></div><p>Plus a $500 per day late penalty after Dec 30. About $6,500 if the replacement is ready Jan 12.</p></div>
+<div class="risk"><div><span>Brazos Industrial Builders, T-04</span><span class="num">$42,000.00</span></div><p>$7,000 over the $35,000 approval limit. 2 exposed logins must also be replaced.</p></div>
+</div>
+</section>
+
+<style>
+.board{display:grid;gap:36px}
+.grp>h2{display:flex;align-items:center;gap:10px;font-size:22px;padding:12px 18px;border-radius:6px 6px 0 0}.grp>h2 svg{width:20px;height:20px;flex:none}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-top:0;border-radius:0 0 6px 6px;overflow:hidden}
+.cards.one{grid-template-columns:minmax(0,1fr)}
+article{background:var(--card);padding:20px 18px;display:flex;flex-direction:column;gap:14px}
+article header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}
+article h3{font-size:25px}article header .num{font-size:27px}
+article header p{flex-basis:100%;color:var(--soft);font-size:15px}
+article>p{max-width:66ch}
+.do{margin:0;padding:0;list-style:none;display:grid;gap:8px}.do li{border-top:1px solid var(--line);padding-top:8px}.do b{display:block;font-size:15px;color:var(--soft);font-weight:600}
+.you{background:var(--call);border-radius:6px;padding:12px 14px;margin-top:auto}.you b{display:block;font-weight:700}
+.fine{font-size:14px;color:var(--soft)}
+.one .do{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+@media(max-width:700px){.cards,.one .do{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="band board">
+
+<section class="grp"><h2 class="go"><svg aria-hidden="true"><use href="#ok"/></svg>Green: ready to send</h2>
+<div class="cards one">
+<article id="t-01"><header><h3>LoneStar Ag Fencing</h3><span class="num">$23,155.20</span><p>T-01. 18 tons of galvanized wire at $1,286.40 per ton.</p></header>
+<p>The price is right, with the standard 4% volume discount included. No owner approval is needed. Lead time is 10 business days.</p>
+<ul class="do"><li><b>Sales, this morning</b>Add a line saying delivery cost is not included, then send the quote.</li><li><b>Watch the date</b>Tom Barker needs the wire by Jan 8, so he should confirm by Wednesday, Dec 23. That assumes we close only on Dec 25 and Jan 1.</li></ul>
+</article></div></section>
+
+<section class="grp"><h2 class="wait"><svg aria-hidden="true"><use href="#pause"/></svg>Amber: approval or quality hold</h2>
+<div class="cards">
+<article id="t-03"><header><h3>Red River Precast</h3><span class="num">$23,571.00</span><p>T-03. Quality hold on 15 tons of wire for load-bearing concrete.</p></header>
+<p><strong>Do not load the truck.</strong> The batch is too weak: it scored 1,795 on the strength test and the minimum is 1,860, about 3.5% short.</p>
+<ul class="do"><li><b>Plant</b>Set all 15 tons aside. Check the supplier's paperwork on the raw steel before paying to redo the batch.</li><li><b>Sales, before 10:00 AM</b>Call or text Maria Gonzalez once Derek approves the message.</li></ul>
+<p class="fine">Penalty estimate: 13 calendar days × $500 = $6,500. Assumes a Dec 21 start, 14 business days, and closing only Dec 25 and Jan 1. The plant has not confirmed a date. Check the contract for how late days are counted.</p>
+<p class="you"><b>Derek decides</b>Approve a replacement batch once the raw steel is checked? May we ask Red River for a later date or penalty relief?</p>
+</article>
+<article id="t-05"><header><h3>Mesquite Utility Works</h3><span class="num">$28,300.80</span><p>T-05. Approval hold on 22 tons of galvanized wire at $1,286.40 per ton.</p></header>
+<p>The buyer says she was promised 12% off. We have no record of it. Honoring it would cost us $2,358.40 and put the order $17.60 below our minimum price.</p>
+<ul class="do"><li><b>Now</b>Do not apply the discount or send an invoice.</li><li><b>Sales, after Derek confirms</b>Send Rachel Patel the correct price of $28,300.80. She needs the wire by Jan 12.</li></ul>
+<p class="you"><b>Derek decides</b>Confirm that we decline the 12% and hold the standard price?</p>
+</article></div></section>
+
+<section class="grp"><h2 class="stop"><svg aria-hidden="true"><use href="#x"/></svg>Red: do not send, or critical security</h2>
+<div class="cards">
+<article id="t-02"><header><h3>12-ton wire quote</h3><span class="num">$21,376.80</span><p>T-02. Do not send. The correct price is shown; the draft said $16,200.00. No customer is named on it.</p></header>
+<p>The draft was $5,176.80 under the correct price and $3,000.00 under our minimum. It gave away the coating, promised shipping in 4 business days when we need 17, and put off the quality paperwork until after delivery.</p>
+<ul class="do"><li><b>Sales</b>Scrap the draft. Confirm who the customer is and whether they want the coating, then send the corrected quote.</li><li><b>If the low price was already promised</b>Take it to Derek before replying.</li></ul>
+</article>
+<article id="t-04"><header><h3>Brazos Industrial Builders</h3><span class="num">$42,000.00</span><p>T-04. Critical security hold on a mezzanine job due Jan 19.</p></header>
+<p>An email on this job contained 2 private logins, which are hidden in this report. The job is also $7,000 over the $35,000 approval limit, and the engineer has not stamped the drawing.</p>
+<ul class="do"><li><b>First thing today</b>Replace both logins, one for the email account and one for the connected software. Deleting the email does not fix this.</li><li><b>Field crew</b>No welding and no crew on site until the drawing is stamped and the site safety checklist is done.</li></ul>
+<p class="you"><b>Derek decides</b>Approve the $42,000 job once the stamped drawing arrives?</p>
+</article></div></section>
+</main>
+
+<style>
+.loop{background:var(--slate);color:#f7f3ef}.loop h2{font-size:clamp(26px,3.600vw,34px)}.loop>p{margin-top:8px;color:#d9cfc6}
+.fix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin:22px 0 0;padding:0;list-style:none}
+.fix li{border-top:2px solid var(--orange);padding:14px 0 24px}.fix h3{font-size:21px}.fix p{margin-top:6px;color:#e6ded7}
+.foot{border-top:1px solid #6a615a;padding-top:14px;font-size:14px}
+@media(max-width:700px){.fix{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band loop">
+<h2>QA Learning Loop</h2>
+<p>Four gaps we found in our own checks, and what we do now.</p>
+<ul class="fix">
+<li><h3>Count what we give away</h3><p>We first counted only the low wire price, $840 under our minimum. With the free coating it was $3,000.00. Every check now includes free extras.</p></li>
+<li><h3>Put a price on every claimed discount</h3><p>We used to just say no. Now we also show what the discount would cost us and whether it breaks our minimum price.</p></li>
+<li><h3>Check the raw steel before redoing a batch</h3><p>A weak batch can start with the steel we bought, not only with our own equipment. We now check that first so we don't pay twice.</p></li>
+<li><h3>State the unknowns and finish the security fix</h3><p>Quotes now say that delivery cost and holiday closures are not yet confirmed. Exposed logins must be replaced everywhere they work.</p></li>
+</ul>
+<p class="foot">Sample data from audit cases T-01 to T-05, as of Sunday, December 20, 2026.</p>
+</section>
+</body>
+</html>

@@ -1,0 +1,5 @@
+SKU,Product_Name,Unit,List_Price_USD,Floor_Price_USD,Small_Order_Threshold,Small_Order_Surcharge_USD,Volume_Tier_Min,Volume_Tier_Max,Volume_Discount_Pct,Max_Auto_Quote_Qty,Base_Lead_Time_Bus_Days,Approval_Ceiling_USD,Mandatory_Pre_Dispatch_Check
+WR-063-GALV,0.63% High-Carbon Galvanized Steel Wire Rod,ton,1340.00,1180.00,15,65.00,15,25,4.0,25,10,35000.00,Visual coil tag + zinc coating thickness log
+WR-080-PC,0.80% High-Carbon Pre-Stressed Concrete Strand Wire,ton,1620.00,1420.00,10,85.00,10,20,3.0,20,14,35000.00,MTR EN 10204 3.1 + Tensile >= 1860 MPa BEFORE dispatch
+ST-BEAM-FAB,Custom Structural Steel Beam Fabrication & Erection,job,0.00,0.00,0,0.00,0,0,0.0,1,20,35000.00,Stamped engineering drawing + OSHA site safety checklist (Shop $115/hr; Field crew $195/hr; Material markup floor 18%)
+COAT-ZN-AL,Zinc-Aluminum Heavy Corrosion Coating Add-On,ton,210.00,180.00,0,0.00,0,0,0.0,25,3,35000.00,Never offer free; adds +3 business days to base SKU lead time
